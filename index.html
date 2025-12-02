@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beauty — About</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="topnav" id="myTopnav">
+        <a href="beauty.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="javascript:void(0);" class="icon" onclick="toggleNav()">☰</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>About Radiant Beauty</h1>
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop"
+          alt="studio"
+          style="
+            height: 260px;
+            object-fit: cover;
+            border-radius: 8px;
+            width: 100%;
+          "
+        />
+        <figcaption class="muted">
+          Our studio — where science meets care
+        </figcaption>
+      </figure>
+
+      <section>
+        <h2>Mission & Values</h2>
+        <p>
+          We craft thoughtful products that celebrate diversity and respect the
+          planet.
+        </p>
+        <ul>
+          <li>Transparency</li>
+          <li>Inclusivity</li>
+          <li>Sustainability</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Our Team</h2>
+        <article>
+          <h3>Leadership</h3>
+          <p class="muted">Experienced cosmetic scientists and designers.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>&copy; 2025 Radiant Beauty</footer>
+
+    <script>
+      function toggleNav() {
+        var x = document.getElementById("myTopnav");
+        if (x.className === "topnav") {
+          x.className += " responsive";
+        } else {
+          x.className = "topnav";
+        }
+      }
+    </script>
+  </body>
+</html>
